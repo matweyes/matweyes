@@ -2,7 +2,9 @@
 
 
 QA engineer since 2023, moving into backend development with Python.
+
 At work I test applications and APIs, check data with SQL, debug problems and turn requirements into test cases inside Agile teams. Alongside that, I'm studying backend development at Mate Academy and building projects with Python, Django, REST APIs, SQL, asyncio and OOP.
+
 I want a Python developer role where I can work on backend projects and learn from experienced engineers. Testing has taught me to read requirements carefully, spot where a system misbehaves and work out why.
 <!--
 **matweyes/matweyes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
